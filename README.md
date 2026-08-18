@@ -78,8 +78,8 @@ Codex 的 DOM 结构可能随更新变化。版本高于 `26.814.41407` 时可�
 ### 2. 克隆并安装
 
 ```bash
-git clone https://github.com/BaiLu-Mo/codex-arknights-all-lives-journey.git
-cd codex-arknights-all-lives-journey/macos
+git clone https://github.com/BaiLu-Mo/codex-arknighs.git
+cd codex-arknighs/macos
 ./scripts/install-dream-skin-macos.sh --no-launch
 ```
 
