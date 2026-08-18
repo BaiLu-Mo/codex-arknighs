@@ -1,0 +1,929 @@
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"] {
+  --ark-paper: #fcfdfd;
+  --ark-cobalt: #155eef;
+  --ark-cobalt-deep: #103f9e;
+  --ark-ink: #122a52;
+  --ark-line: rgb(21 94 239 / .22);
+  --ark-serif: "Source Han Serif CN VF", "思源宋体 CN VF", "Source Han Serif SC VF", "Source Han Serif SC", "Songti SC", serif;
+  --ds-immersive-edge: rgb(252 253 253 / .28);
+  --ds-immersive-mid: rgb(252 253 253 / .14);
+  --ds-immersive-far: rgb(252 253 253 / .05);
+  --ds-immersive-sidebar: rgb(252 253 253 / .78);
+  --ds-task-immersive-sidebar: rgb(252 253 253 / .90);
+  --ds-immersive-composer-solid: rgb(255 255 255 / .96);
+  --ds-immersive-line: var(--ark-line);
+  --ds-task-immersive-edge: rgb(252 253 253 / .95);
+  --ds-task-immersive-mid: rgb(252 253 253 / .88);
+  --ds-task-immersive-far: rgb(252 253 253 / .16);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"] body {
+  background-color: var(--ark-paper) !important;
+  font-family: var(--ark-serif) !important;
+  letter-spacing: 0 !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  :where(button, input, textarea, select, option) {
+  font-family: var(--ark-serif) !important;
+  letter-spacing: 0 !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel {
+  border-color: var(--ark-line) !important;
+  border-radius: 0 8px 8px 0 !important;
+  box-shadow: 8px 0 24px rgb(18 42 82 / .07) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"][data-dream-art-wide="true"]
+  aside.app-shell-left-panel {
+  background: linear-gradient(90deg, rgb(255 255 255 / .92), rgb(252 253 253 / .68)) !important;
+  border-right: 1px solid var(--ark-line) !important;
+  box-shadow: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel button,
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel a {
+  border-radius: 4px !important;
+}
+
+/* Visual brand label only. The underlying mode name and menu semantics stay native. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel button[aria-label^="切换模式"] > span:first-child {
+  overflow: visible !important;
+  font-size: 0 !important;
+  font-weight: 400 !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel button[aria-label^="切换模式"] > span:first-child::before {
+  content: "RHODES";
+  color: inherit;
+  font-family: "Times New Roman", Baskerville, serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel button[aria-label^="切换模式"][aria-label$="ChatGPT"]
+  > span:first-child::before {
+  content: "ChatPRTS";
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel [class~="bg-token-list-hover-background"],
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel [aria-current="page"] {
+  position: relative;
+  border: 0 !important;
+  border-radius: 4px !important;
+  background: rgb(21 94 239 / .08) !important;
+  box-shadow: inset 2px 0 var(--ark-cobalt) !important;
+}
+
+/* Project roots become compact operation plates. Native project icons,
+   project selection, drag targets and hover actions remain untouched. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row {
+  position: relative;
+  height: 36px !important;
+  min-height: 36px;
+  margin-block: 2px;
+  padding-right: 20px;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #202833 !important;
+  isolation: isolate;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row
+  > :is([class~="pl-1"], [class~="ps-1"])::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0 -8px;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg,
+      transparent 7%, rgb(72 87 104 / .18) 9% 11%, transparent 13% 57%,
+      rgb(72 87 104 / .38) 59% 61%, transparent 63% 87%,
+      rgb(72 87 104 / .18) 89% 91%, transparent 93%),
+    radial-gradient(circle, rgb(74 90 108 / .14) 0 1.35px, transparent 1.75px) 76% 50% / 10px 10px,
+    linear-gradient(90deg, transparent, rgb(255 255 255 / .76) 10%, rgb(255 255 255 / .90) 48%, rgb(255 255 255 / .74) 90%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  filter: blur(.2px);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: -6px;
+  right: 17px;
+  width: 1px;
+  height: 48px;
+  pointer-events: none;
+  background: rgb(60 72 86 / .48);
+  transform: rotate(18deg);
+  transform-origin: center;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 3px;
+  right: 4px;
+  bottom: 3px;
+  width: 3px;
+  pointer-events: none;
+  background: rgb(21 94 239 / .48);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row:is(
+    [aria-current="page"],
+    [class~="bg-token-list-hover-background"]
+  ) {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #111820 !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row:is(
+    [aria-current="page"],
+    [class~="bg-token-list-hover-background"]
+  ) > :is([class~="pl-1"], [class~="ps-1"])::before {
+  background:
+    linear-gradient(180deg,
+      transparent 7%, rgb(21 94 239 / .20) 9% 11%, transparent 13% 57%,
+      rgb(21 94 239 / .38) 59% 61%, transparent 63% 87%,
+      rgb(21 94 239 / .20) 89% 91%, transparent 93%),
+    radial-gradient(circle, rgb(21 94 239 / .14) 0 1.4px, transparent 1.8px) 76% 50% / 10px 10px,
+    linear-gradient(90deg, transparent, rgb(239 245 255 / .76) 14%, rgb(255 255 255 / .90) 48%, rgb(235 243 255 / .72) 86%, transparent);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row:is(
+    [aria-current="page"],
+    [class~="bg-token-list-hover-background"]
+  )::after {
+  background: var(--ark-cobalt);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row:hover {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel [data-app-action-sidebar-project-row]:is(:hover, :focus-within)
+  button[aria-label$="的项目操作"],
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel [data-app-action-sidebar-project-row]:is(:hover, :focus-within)
+  button:is([aria-label$="中新建任务"], [aria-label$="中开始新聊天"]) {
+  color: var(--ark-cobalt) !important;
+  opacity: 1 !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel [data-app-action-sidebar-project-row]
+  > div:nth-of-type(2) {
+  position: relative;
+  z-index: 6;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel [data-app-action-sidebar-project-row]:is(:hover, :focus-within)
+  button:is(
+    [aria-label$="的项目操作"],
+    [aria-label$="中新建任务"],
+    [aria-label$="中开始新聊天"]
+  ) svg {
+  color: var(--ark-cobalt) !important;
+  opacity: 1 !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel [data-app-action-sidebar-project-row]:is(:hover, :focus-within)
+  button:is(
+    [aria-label$="的项目操作"],
+    [aria-label$="中新建任务"],
+    [aria-label$="中开始新聊天"]
+  )
+  svg :is(path, circle, line, polyline, polygon, rect) {
+  stroke: currentColor !important;
+  stroke-width: .55px !important;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row:hover
+  > :is([class~="pl-1"], [class~="ps-1"])::before {
+  background:
+    linear-gradient(180deg,
+      transparent 7%, rgb(21 94 239 / .16) 9% 11%, transparent 13% 57%,
+      rgb(21 94 239 / .32) 59% 61%, transparent 63% 87%,
+      rgb(21 94 239 / .16) 89% 91%, transparent 93%),
+    radial-gradient(circle, rgb(21 94 239 / .13) 0 1.4px, transparent 1.8px) 76% 50% / 10px 10px,
+    linear-gradient(90deg, transparent, rgb(244 248 255 / .72) 14%, rgb(255 255 255 / .88) 48%, rgb(239 245 255 / .68) 86%, transparent);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row
+  :is([data-sidebar-project-drop-zone="project-icon"], [data-sidebar-project-kind]) {
+  position: relative;
+  z-index: 5;
+  width: 34px !important;
+  height: 34px !important;
+  flex: 0 0 34px;
+  margin: 0 5px 0 -1px !important;
+  border: 0;
+  border-radius: 50%;
+  background:
+    linear-gradient(180deg, transparent 58%, rgb(72 87 104 / .80) 59% 61%, transparent 62%),
+    radial-gradient(circle,
+      rgb(255 255 255 / .96) 0 12.5px,
+      rgb(72 82 92 / .88) 13px 16px,
+      transparent 16.5px);
+  color: #56616d !important;
+  isolation: isolate;
+  filter: drop-shadow(0 1px 1px rgb(18 42 82 / .12));
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row
+  :is([data-sidebar-project-drop-zone="project-icon"], [data-sidebar-project-kind])::before,
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row
+  :is([data-sidebar-project-drop-zone="project-icon"], [data-sidebar-project-kind])::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row
+  :is([data-sidebar-project-drop-zone="project-icon"], [data-sidebar-project-kind])::before {
+  inset: 5px;
+  z-index: 0;
+  background: #f9fafb;
+  filter:
+    drop-shadow(0 0 1px rgb(104 116 128 / .72))
+    drop-shadow(0 1px 1px rgb(18 42 82 / .16));
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row
+  :is([data-sidebar-project-drop-zone="project-icon"], [data-sidebar-project-kind])::after {
+  inset: 6px;
+  z-index: 1;
+  background: #8d98a4;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row
+  :is([data-sidebar-project-drop-zone="project-icon"], [data-sidebar-project-kind])
+  :is(button, svg) {
+  position: relative;
+  z-index: 2;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row
+  :is([data-sidebar-project-drop-zone="project-icon"], [data-sidebar-project-kind]) svg {
+  width: 14px !important;
+  height: 14px !important;
+  padding: 1px;
+  background: #fbfcfd;
+  clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row .text-fade-truncate {
+  position: relative;
+  z-index: 3;
+  display: block !important;
+  max-width: 100%;
+  padding: 0 1px 9px 0 !important;
+  overflow: hidden;
+  color: currentColor !important;
+  font-size: 14px !important;
+  font-weight: 445 !important;
+  line-height: 20px !important;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / .88) 12%, rgb(255 255 255 / .88) 88%, transparent);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  aside.app-shell-left-panel .group\/folder-row .text-fade-truncate::after {
+  content: "OPERATION";
+  position: absolute;
+  bottom: 1px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgb(53 70 89 / .56);
+  font: 600 7px/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  white-space: nowrap;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.main-surface {
+  border-color: var(--ark-line) !important;
+  border-radius: 8px 0 0 0 !important;
+  box-shadow: -8px 0 24px rgb(18 42 82 / .06) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"][data-dream-art-wide="true"]
+  main.main-surface.dream-skin-home-shell {
+  background: linear-gradient(90deg, rgb(252 253 253 / .18), transparent 62%) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.main-surface > header.app-header-tint {
+  border-bottom-color: var(--ark-line) !important;
+  text-shadow: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home [data-feature="game-source"] {
+  color: var(--ark-ink) !important;
+  font-size: 24px !important;
+  font-weight: 650 !important;
+  line-height: 1.35 !important;
+}
+
+/* Final layout choice: retain Codex's native sidebar density while placing
+   the home title in the upper-left archive field selected during review. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home {
+  --thread-content-max-width: min(1040px, calc(100cqw - 44px)) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home-title-row {
+  justify-content: flex-start !important;
+  padding-left: 7% !important;
+  padding-right: 28px !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home-title-stack {
+  width: min(460px, 38%) !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home [data-feature="game-source"]::after {
+  margin-top: 10px;
+  color: rgb(18 42 82 / .68);
+  font: 600 10px/1.5 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  text-transform: uppercase;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home [data-feature="game-source"].dream-skin-home-title-source {
+  position: relative;
+  width: min(280px, 100%) !important;
+  height: 260px;
+  overflow: hidden;
+  transform: translateX(-20px);
+  mix-blend-mode: normal;
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  pointer-events: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home [data-feature="game-source"].dream-skin-home-title-source::after {
+  content: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home-title-source > :not(.dream-skin-home-title-art) {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home-title-art {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: auto;
+  max-width: none;
+  height: 100%;
+  transform: translateX(-10%);
+  user-select: none;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home [data-feature="game-source"] button {
+  margin-inline: 4px;
+  padding: 2px 7px 3px;
+  border-color: rgb(21 94 239 / .30);
+  border-radius: 4px;
+  background: rgb(255 255 255 / .68);
+  color: var(--ark-cobalt-deep) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions:not(:has(button[class~="group/home-suggestion-list-item"])) {
+  --ark-suggestion-art-size: 190px;
+  z-index: 4;
+  width: min(950px, calc(100% - 24px));
+  height: 190px;
+  margin-inline: auto;
+  /* Keep the approved lower action lane independent from temporary native
+     promotions such as Try ChatGPT Voice, which the user can dismiss. */
+  transform: translateY(clamp(92px, 11vh, 112px));
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions:not(:has(button[class~="group/home-suggestion-list-item"])) > div,
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions:not(:has(button[class~="group/home-suggestion-list-item"])) > div > div,
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions:not(:has(button[class~="group/home-suggestion-list-item"])) > div > div > div {
+  height: 100%;
+  min-height: 0;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions button:not([class~="group/home-suggestion-list-item"]) {
+  position: relative;
+  min-height: 190px !important;
+  padding: 0 !important;
+  overflow: hidden;
+  border: 0 !important;
+  border-radius: 4px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  transform: none !important;
+}
+
+/* The wide-art engine rule is more specific than a theme's ordinary button
+   rule. Match it here so the four cutouts stay truly unframed. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"][data-dream-art-wide="true"]
+  main.main-surface.dream-skin-home-shell
+  .dream-skin-home .group\/home-suggestions button:not([class~="group/home-suggestion-list-item"]) {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions button:not([class~="group/home-suggestion-list-item"]):hover {
+  background: rgb(255 255 255 / .10) !important;
+  box-shadow: inset 0 0 0 1px rgb(21 94 239 / .24) !important;
+  transform: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"][data-dream-art-wide="true"]
+  main.main-surface.dream-skin-home-shell
+  .dream-skin-home .group\/home-suggestions button:not([class~="group/home-suggestion-list-item"]):hover {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 5px 8px rgb(21 94 239 / .16));
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions
+  button:not([class~="group/home-suggestion-list-item"]) > :not(.dream-skin-suggestion-art) {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Selecting a mode replaces the four cards with Codex's compact follow-up
+   list. Keep that native list readable and do not reuse the four art tiles. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions
+  button[class~="group/home-suggestion-list-item"] {
+  min-height: 40px !important;
+  height: auto !important;
+  padding: 0 4px 0 0 !important;
+  overflow: visible !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  border: 0 !important;
+  border-radius: 6px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  transform: none !important;
+  text-align: left !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions
+  button[class~="group/home-suggestion-list-item"]:hover {
+  border: 0 !important;
+  background: rgb(21 94 239 / .06) !important;
+  box-shadow: none !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"][data-dream-art-wide="true"]
+  main.main-surface.dream-skin-home-shell
+  .dream-skin-home .group\/home-suggestions
+  button[class~="group/home-suggestion-list-item"] {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .dream-skin-suggestion-art {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--ark-suggestion-art-size);
+  height: var(--ark-suggestion-art-size);
+  display: block;
+  overflow: hidden;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .dream-skin-suggestion-art > img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: auto;
+  max-width: none;
+  height: 100%;
+  user-select: none;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-suggestion-art[data-dream-suggestion-index="1"] > img {
+  transform: translateX(-30%);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-suggestion-art[data-dream-suggestion-index="2"] > img {
+  transform: translateX(-50%);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-suggestion-art[data-dream-suggestion-index="3"] > img {
+  transform: translateX(-70%);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-suggestion-art[data-dream-suggestion-index="4"] > img {
+  transform: translateX(-90%);
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .composer-surface-chrome {
+  min-height: 76px;
+  border-radius: 8px !important;
+  background: rgb(255 255 255 / .90) !important;
+  box-shadow: 0 8px 24px rgb(18 42 82 / .10), inset 0 0 0 1px var(--ark-line) !important;
+  backdrop-filter: blur(8px) saturate(102%) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  [data-codex-composer="true"] p.placeholder[data-placeholder]::after {
+  content: "构思本次战术指挥" !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home-utility {
+  border-radius: 8px 8px 0 0 !important;
+  background: rgb(255 255 255 / .90) !important;
+  box-shadow: inset 1px 0 var(--ark-line), inset -1px 0 var(--ark-line), inset 0 1px var(--ark-line) !important;
+  backdrop-filter: blur(8px) saturate(102%) !important;
+}
+
+/* Keep the project label and the selected project on one compact row. The
+   base skin positions the label absolutely above the native picker. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home div.dream-skin-home-utility:has(> .horizontal-scroll-fade-mask .group\/project-selector) {
+  padding-top: 6px !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home div.dream-skin-home-utility:has(> .horizontal-scroll-fade-mask .group\/project-selector)::before {
+  position: static !important;
+  inset: auto !important;
+  display: block !important;
+  flex: 0 0 auto;
+  align-self: center;
+  white-space: nowrap;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home:has(.dream-skin-home-utility) .composer-surface-chrome {
+  border-radius: 0 0 8px 8px !important;
+  box-shadow: 0 8px 24px rgb(18 42 82 / .10), inset 1px 0 var(--ark-line), inset -1px 0 var(--ark-line), inset 0 -1px var(--ark-line) !important;
+}
+
+/* Confirmed task layout: retain a 700px reading lane and let Codex's native
+   summary column reserve the right side for the artwork. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-task {
+  --thread-content-max-width: min(700px, calc(100cqw - 520px)) !important;
+}
+
+/* The native utility sidebar already removes its own width from the thread
+   container. Do not subtract the artwork reserve a second time while it is
+   open; use the remaining conversation surface instead. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.dream-skin-task:has(aside) {
+  --thread-content-max-width: min(980px, calc(100cqw - 40px)) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.dream-skin-task > div:has(> aside) > aside {
+  border-left: 1px solid rgb(21 94 239 / .18) !important;
+  background: rgb(252 253 253 / .64) !important;
+  box-shadow: -10px 0 26px rgb(18 42 82 / .06) !important;
+  -webkit-backdrop-filter: blur(7px) saturate(106%) !important;
+  backdrop-filter: blur(7px) saturate(106%) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.dream-skin-task > div:has(> aside) > aside
+  [class~="bg-token-main-surface-primary"] {
+  background: transparent !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.dream-skin-task > div:has(> aside) > aside
+  [class~="bg-token-bg-fog"] {
+  background: rgb(255 255 255 / .58) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.dream-skin-task > div:has(> aside) > aside button:hover {
+  background: rgb(255 255 255 / .76) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.main-surface:not(.dream-skin-home-shell) .thread-scroll-container {
+  /* The composer is already accounted for by Codex's reverse-flow thread
+     layout. Extra bottom padding puts the focused caret outside the scroll
+     safe area and pulls an intentionally scrolled-up thread down on every
+     keystroke. */
+  scroll-padding-bottom: 0;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  main.main-surface:not(.dream-skin-home-shell) article {
+  border-color: rgb(21 94 239 / .14) !important;
+  background: rgb(255 255 255 / .88) !important;
+  box-shadow: 0 8px 22px rgb(18 42 82 / .07) !important;
+  backdrop-filter: blur(5px) saturate(102%) !important;
+}
+
+/* The native output/source surface keeps its position and all native events.
+   These semantic hooks only tune its material, overflow cue and row states. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-panel {
+  overflow: hidden;
+  border: 1px solid rgb(21 94 239 / .20) !important;
+  border-radius: 6px !important;
+  background: rgb(255 255 255 / .78) !important;
+  box-shadow: 0 8px 24px rgb(18 42 82 / .09) !important;
+  -webkit-backdrop-filter: blur(9px) saturate(104%) !important;
+  backdrop-filter: blur(8px) saturate(102%) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-panel [class~="bg-token-dropdown-background"] {
+  background: transparent !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  :is(.dream-skin-summary-output, .dream-skin-summary-sources) {
+  color: var(--ark-ink) !important;
+  text-shadow: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  :is(.dream-skin-summary-output, .dream-skin-summary-sources)::after {
+  background: rgb(21 94 239 / .14) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-section-body {
+  position: relative;
+  overflow: hidden !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-section-body button:not(.dream-skin-summary-more) {
+  min-width: 0;
+  border-radius: 3px !important;
+  transition: background-color 140ms ease, box-shadow 140ms ease, color 140ms ease;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-section-body button:not(.dream-skin-summary-more)
+  :is([class~="truncate"], [class~="text-ellipsis"]) {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-section-body button:not(.dream-skin-summary-more):hover {
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--ark-cobalt-deep) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-section-body button:not(.dream-skin-summary-more):hover::before {
+  background: rgb(21 94 239 / .06) !important;
+  box-shadow: inset 2px 0 var(--ark-cobalt) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-section-body button:not(.dream-skin-summary-more):focus-visible {
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  color: var(--ark-cobalt-deep) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-section-body button:not(.dream-skin-summary-more):focus-visible::before {
+  background: rgb(21 94 239 / .07) !important;
+  box-shadow: inset 2px 0 var(--ark-cobalt), inset 0 0 0 1px rgb(21 94 239 / .52) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-more {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  justify-content: flex-start !important;
+  overflow: visible !important;
+  border-radius: 3px !important;
+  background: rgb(255 255 255 / .72) !important;
+  color: rgb(18 42 82 / .62) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-overflow .dream-skin-summary-more::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  left: 0;
+  height: 24px;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0), rgb(255 255 255 / .78));
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-summary-more:hover {
+  color: var(--ark-cobalt-deep) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  button[class~="bg-token-foreground"] {
+  border-radius: 6px !important;
+  background: var(--ark-cobalt-deep) !important;
+  box-shadow: none !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"] article,
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  [data-message-author-role] {
+  border-radius: 8px;
+}
+
+/* Half-screen workspaces on tall secondary displays crop a 16:9 wallpaper
+   heavily on both sides. Right-align the artwork at those aspect ratios so
+   the hand remains visible; ordinary landscape windows keep the approved
+   focal point unchanged. Task paint layers must share the same position or
+   their translucent copies would ghost against each other. */
+@media (max-aspect-ratio: 4 / 3) {
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"][data-dream-art-wide="true"]:has(main.main-surface.dream-skin-home-shell) body {
+    background-position: 100% var(--ds-focus-y) !important;
+    background-size: auto 100% !important;
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    main.main-surface:not(.dream-skin-home-shell)::before {
+    background-position: center, center, 100% var(--ds-focus-y) !important;
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]:is(
+    [data-dream-task-mode="ambient"],
+    [data-dream-art-task-mode="ambient"],
+    [data-dream-task-mode="banner"],
+    [data-dream-art-task-mode="banner"]
+  )[data-dream-art-wide="true"]:has(main.main-surface:not(.dream-skin-home-shell)) body {
+    background-position: 100% var(--ds-focus-y) !important;
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-home .group\/home-suggestions:not(:has(button[class~="group/home-suggestion-list-item"])) {
+    /* The native hero anchor stays at 450px on this layout. Positioning the
+       group at 100dvh - 400px leaves its 190px artwork about 96px above the
+       composer while adapting to different tall-display heights. */
+    transform: translateY(calc(100dvh - 850px));
+  }
+}
+
+@media (max-width: 900px) {
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-home [data-feature="game-source"].dream-skin-home-title-source {
+    width: min(240px, 100%) !important;
+    height: 178px;
+    transform: translateX(-12px);
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-home-title-row {
+    padding-left: 7% !important;
+    padding-right: 20px !important;
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-home-title-stack {
+    width: min(460px, 62%) !important;
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-home [data-feature="game-source"] {
+    font-size: 19px !important;
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-home .group\/home-suggestions:not(:has(button[class~="group/home-suggestion-list-item"])) {
+    --ark-suggestion-art-size: 154px;
+    width: min(730px, calc(100% - 16px));
+    height: 154px;
+    transform: translateY(clamp(92px, 12vh, 116px));
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-home .group\/home-suggestions button:not([class~="group/home-suggestion-list-item"]) {
+    min-height: 154px !important;
+  }
+}
+
+@media (min-width: 1100px) and (max-width: 1439px) {
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-task {
+    --thread-content-max-width: min(640px, calc(100cqw - 400px)) !important;
+  }
+}
+
+@media (max-width: 1099px) {
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+    .dream-skin-task {
+    --thread-content-max-width: min(760px, calc(100cqw - 32px)) !important;
+  }
+
+  html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"] {
+    --ds-task-immersive-mid: rgb(252 253 253 / .92);
+    --ds-task-immersive-far: rgb(252 253 253 / .54);
+  }
+}

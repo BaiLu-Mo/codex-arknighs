@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "preset-arknights-all-lives-journey",
+  "name": "众生行记",
+  "brandSubtitle": "FIELD RECORD / CODEX",
+  "tagline": "这片大地，与其上的众生。",
+  "projectPrefix": "行动记录 · ",
+  "projectLabel": "选择项目",
+  "statusText": "FIELD RECORD ONLINE",
+  "quote": "TRACE / OBSERVE / RECORD",
+  "image": "background.jpg",
+  "titleImage": "title-suggestions-sprite.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.54,
+    "focusY": 0.43,
+    "safeArea": "center",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#fcfdfd",
+    "panel": "#ffffff",
+    "panelAlt": "#f3f7fa",
+    "accent": "#155eef",
+    "accentAlt": "#2f7bff",
+    "secondary": "#bfd5f7",
+    "highlight": "#103f9e",
+    "text": "#122a52",
+    "muted": "#687fa3",
+    "line": "rgba(21, 94, 239, 0.24)"
+  }
+}
