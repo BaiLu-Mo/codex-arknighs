@@ -480,6 +480,20 @@ html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
   min-height: 0;
 }
 
+/* Codex now hides the fourth native suggestion at its own container
+   breakpoint. This theme replaces that responsive card treatment with four
+   compact art modules, so keep all four wrappers present at every supported
+   desktop width and divide the approved lane evenly. */
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions:not(:has(button[class~="group/home-suggestion-list-item"])) > div > div {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
+  .dream-skin-home .group\/home-suggestions:not(:has(button[class~="group/home-suggestion-list-item"])) > div > div > div {
+  display: block !important;
+}
+
 html.codex-dream-skin[data-dream-theme="preset-arknights-all-lives-journey"]
   .dream-skin-home .group\/home-suggestions button:not([class~="group/home-suggestion-list-item"]) {
   position: relative;
