@@ -11,6 +11,7 @@
   const EVA_DOGMA_LABEL_ID = "codex-dream-skin-eva-dogma-label";
   const SUGGESTION_ART_CLASS = "dream-skin-suggestion-art";
   const SUGGESTION_LIST_ITEM_CLASS = "group/home-suggestion-list-item";
+  const ARKNIGHTS_REPAIR_FALLBACK_CLASS = "dream-skin-arknights-repair-fallback";
   const THEME_OWNER_ATTR = "data-dream-skin-theme-owner";
   const CONVERSATION_CLASSES = [
     "dream-skin-thread-content", "dream-skin-message",
@@ -1197,11 +1198,56 @@
     }
     syncHomeLayoutState(home, homeTitle);
     const suggestions = home?.querySelector?.('[class~="group/home-suggestions"]') || null;
-    const primarySuggestionButtons = home
-      ? [...home.querySelectorAll('[class~="group/home-suggestions"] button')]
-        .filter((button) => !button.classList.contains(SUGGESTION_LIST_ITEM_CLASS))
-        .slice(0, 4)
+    let repairFallback = suggestions?.querySelector?.(`.${ARKNIGHTS_REPAIR_FALLBACK_CLASS}`) || null;
+    const compactSuggestionListActive = Boolean(
+      suggestions?.querySelector?.(`button[class~="${SUGGESTION_LIST_ITEM_CLASS}"]`),
+    );
+    const nativePrimarySuggestionButtons = suggestions
+      ? [...suggestions.querySelectorAll("button")].filter((button) => (
+        !button.classList.contains(SUGGESTION_LIST_ITEM_CLASS) &&
+        !button.closest?.(`.${ARKNIGHTS_REPAIR_FALLBACK_CLASS}`)
+      ))
       : [];
+    const needsRepairFallback = Boolean(
+      THEME.id === "preset-arknights-all-lives-journey" &&
+      titleArtUrl &&
+      !compactSuggestionListActive &&
+      nativePrimarySuggestionButtons.length === 3,
+    );
+    if (needsRepairFallback && !repairFallback) {
+      const sampleButton = nativePrimarySuggestionButtons.at(-1) || null;
+      const sampleWrapper = sampleButton?.parentElement || null;
+      const nativeGrid = sampleWrapper?.parentElement || null;
+      if (sampleButton && sampleWrapper && nativeGrid) {
+        repairFallback = sampleWrapper.cloneNode(false);
+        repairFallback.classList.add(ARKNIGHTS_REPAIR_FALLBACK_CLASS);
+        repairFallback.removeAttribute("id");
+        ownThemeNode(repairFallback);
+
+        const repairButton = sampleButton.cloneNode(false);
+        repairButton.removeAttribute("id");
+        repairButton.removeAttribute("aria-describedby");
+        repairButton.setAttribute("aria-label", TASK_MAP_LABELS[3][0]);
+        repairButton.setAttribute("title", TASK_MAP_LABELS[3][0]);
+        repairButton.addEventListener("click", (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          void activateTaskMapEntry(3);
+        });
+        const accessibleLabel = document.createElement("span");
+        accessibleLabel.textContent = TASK_MAP_LABELS[3][0];
+        repairButton.appendChild(accessibleLabel);
+        repairFallback.appendChild(repairButton);
+        nativeGrid.appendChild(repairFallback);
+      }
+    } else if (!needsRepairFallback && repairFallback) {
+      repairFallback.remove();
+      repairFallback = null;
+    }
+    const primarySuggestionButtons = [
+      ...nativePrimarySuggestionButtons,
+      ...(repairFallback ? [...repairFallback.querySelectorAll("button")] : []),
+    ].slice(0, 4);
     const suggestionButtons = THEME.id === "preset-arknights-all-lives-journey" && titleArtUrl
       ? primarySuggestionButtons : [];
     const activeSuggestionArt = new Set();
